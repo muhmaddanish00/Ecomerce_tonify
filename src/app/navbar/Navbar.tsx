@@ -23,7 +23,7 @@ export default async function Navbar() {
     const session = await getServerSession(authOptions)
     const cart = await getCart()
   return (
-    <div className='sticky z-50  top-0 bg-base-100/70 max-w-7xl min-w-[300px] mx-auto'>
+    <div className='sticky z-50 pt-6 pb-2 top-0 bg-base-100/70 max-w-7xl min-w-[300px]'>
         <div className='navbar  md:flex-row flex-col'>
             <div className='flex-1'>
                 <Link href='/'>
